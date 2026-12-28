@@ -45,12 +45,12 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/kartikkparik/twiggy-genie"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="twiggy-genie" /></a>
+  <a href="https://github.com/kartikkparik/faceless-channel"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="faceless-channel" /></a>
   <a href="https://github.com/kartikkparik/webmango"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="webmango" /></a>
-  <a href="https://github.com/kartikkparik/drashyam"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="drashyam" /></a>
-  <a href="https://github.com/kartikkparik/2d-spirit"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="2d-spirit" /></a>
-  <a href="https://github.com/kartikkparik/faceless-channel"><img src="./profile/cards/11-repo-5.svg" width="49%" alt="faceless-channel" /></a>
-  <a href="https://github.com/kartikkparik/recap-channel"><img src="./profile/cards/11-repo-6.svg" width="49%" alt="recap-channel" /></a>
+  <a href="https://github.com/kartikkparik/2d-spirit"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="2d-spirit" /></a>
+  <a href="https://github.com/kartikkparik/recap-channel"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="recap-channel" /></a>
+  <a href="https://github.com/kartikkparik/twiggy-genie"><img src="./profile/cards/11-repo-5.svg" width="49%" alt="twiggy-genie" /></a>
+  <a href="https://github.com/kartikkparik/drashyam"><img src="./profile/cards/11-repo-6.svg" width="49%" alt="drashyam" /></a>
   <a href="https://github.com/kartikkparik/FragileRefusal"><img src="./profile/cards/11-repo-7.svg" width="49%" alt="FragileRefusal" /></a>
   <a href="https://github.com/kartikkparik/drashyam-web"><img src="./profile/cards/11-repo-8.svg" width="49%" alt="drashyam-web" /></a>
   <a href="https://github.com/kartikkparik/bhagola"><img src="./profile/cards/11-repo-9.svg" width="49%" alt="bhagola" /></a>
