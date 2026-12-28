@@ -67,7 +67,6 @@
   <a href="https://www.geeksforgeeks.org/profile/kartikpareekai"><img src="./profile/cards/12-link-6-gfg.svg" width="11.7%" alt="GeeksforGeeks" /></a>
   <a href="https://www.hackerrank.com/profile/kartikpare0"><img src="./profile/cards/12-link-7-hackerrank.svg" width="11.7%" alt="HackerRank" /></a>
   <a href="https://kartikpareek.is-a.dev/"><img src="./profile/cards/12-link-8-portfolio.svg" width="11.7%" alt="Portfolio" /></a>
-  <a href="https://kartikpareek.is-a.dev/"><img src="./profile/cards/12-link-8-portfolio.svg" width="11.7%" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
