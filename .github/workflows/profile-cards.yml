@@ -27,9 +27,6 @@ jobs:
       - name: Install dependencies
         run: pip install fonttools pillow
 
-      - name: Apply Kaggle link patch
-        run: python profile/apply_patch.py
-
       - name: Render cards (live avatar + contribution data)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -39,6 +36,6 @@ jobs:
         run: |
           git config user.name "kartikkparik"
           git config user.email "232898475+kartikkparik@users.noreply.github.com"
-          git add profile/render.py profile/cards/12-link-8-kaggle.svg profile/cards/12-link-9-portfolio.svg
-          git diff --cached --quiet || git commit -m "feat(profile): render Kaggle link card"
+          git add profile/cards README.md
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
           git push
