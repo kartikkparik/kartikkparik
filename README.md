@@ -87,7 +87,7 @@
 - **Contributions / Activity:** the real contribution calendar as a Tetris-style grid with a crane, and a 60-day activity ribbon.
 - **Trophies:** auto-ranked gold/silver/bronze trophies for commits, stars, PRs, repos, followers, issues and experience.
 - **Achievements:** live GitHub achievement badges with tier chips.
-- **Competitive Programming:** live solved counts for LeetCode, CodeChef, GeeksforGeeks and HackerRank (refreshed daily; shows "0 solved · active" until counts grow); datasets and notebooks on Kaggle (kaggle.com/kartikpareekai).
+- **Competitive Programming:** live solved counts for LeetCode, CodeChef, GeeksforGeeks and HackerRank (refreshed daily; shows "0 solved · active" until counts grow).
 - **Projects:** every public repository — cards above show live names, descriptions and language chips, linked to each repo.
 - **Links:** email, LinkedIn, GitHub, LeetCode, CodeChef, GeeksforGeeks, HackerRank, Kaggle and Portfolio — linked above.
 
