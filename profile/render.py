@@ -26,6 +26,7 @@ FONTS = ROOT / "fonts"
 STATIC = os.environ.get("STATIC") == "1"
 OUT.mkdir(exist_ok=True)
 ICONS = json.loads((ROOT / "icons.json").read_text())
+ICONS.update(json.loads((ROOT / "icons-extra.json").read_text()))
 
 # ─────────── palette: charcoal + tangerine / butter / sage / blush ───────────
 BG, BG2, LINE = "#0F1012", "#17191C", "#26292E"
@@ -1084,10 +1085,14 @@ def write_readme(data):
 # ─────────── 12 · CONNECT buttons + footer ───────────
 LINKS = [("gmail", "Email"), ("linkedin", "LinkedIn"), ("github", "GitHub"), ("leetcode", "LeetCode"),
          ("codechef", "CodeChef"), ("geeksforgeeks", "GFG"), ("hackerrank", "HackerRank"),
-         ("portfolio", "Portfolio")]
+         ("kaggle", "Kaggle"), ("portfolio", "Portfolio")]
 
 
 def connect():
+    keep = {f"12-link-{i + 1}-{lab.lower()}.svg" for i, (_, lab) in enumerate(LINKS)}
+    for p in OUT.glob("12-link-*.svg"):
+        if p.name not in keep:
+            p.unlink()
     for i, (slug, lab) in enumerate(LINKS):
         w, h = 180, 56
         if slug == "portfolio":
