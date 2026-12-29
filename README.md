@@ -45,8 +45,8 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/kartikkparik/faceless-channel"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="faceless-channel" /></a>
-  <a href="https://github.com/kartikkparik/webmango"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="webmango" /></a>
+  <a href="https://github.com/kartikkparik/webmango"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="webmango" /></a>
+  <a href="https://github.com/kartikkparik/faceless-channel"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="faceless-channel" /></a>
   <a href="https://github.com/kartikkparik/2d-spirit"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="2d-spirit" /></a>
   <a href="https://github.com/kartikkparik/recap-channel"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="recap-channel" /></a>
   <a href="https://github.com/kartikkparik/twiggy-genie"><img src="./profile/cards/11-repo-5.svg" width="49%" alt="twiggy-genie" /></a>
