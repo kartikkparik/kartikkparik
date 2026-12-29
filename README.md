@@ -59,14 +59,15 @@
 <!-- PROJECTS:END -->
 
 <p align="center">
-  <a href="mailto:kartikpare0@gmail.com"><img src="./profile/cards/12-link-1-email.svg" width="11.7%" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/kartikkparik"><img src="./profile/cards/12-link-2-linkedin.svg" width="11.7%" alt="LinkedIn" /></a>
-  <a href="https://github.com/kartikkparik"><img src="./profile/cards/12-link-3-github.svg" width="11.7%" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/kartikkparik/"><img src="./profile/cards/12-link-4-leetcode.svg" width="11.7%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/kartikpareekai"><img src="./profile/cards/12-link-5-codechef.svg" width="11.7%" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/kartikpareekai"><img src="./profile/cards/12-link-6-gfg.svg" width="11.7%" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/profile/kartikpare0"><img src="./profile/cards/12-link-7-hackerrank.svg" width="11.7%" alt="HackerRank" /></a>
-  <a href="https://kartikpareek.is-a.dev/"><img src="./profile/cards/12-link-8-portfolio.svg" width="11.7%" alt="Portfolio" /></a>
+  <a href="mailto:kartikpare0@gmail.com"><img src="./profile/cards/12-link-1-email.svg" width="10.4%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/kartikkparik"><img src="./profile/cards/12-link-2-linkedin.svg" width="10.4%" alt="LinkedIn" /></a>
+  <a href="https://github.com/kartikkparik"><img src="./profile/cards/12-link-3-github.svg" width="10.4%" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/kartikkparik/"><img src="./profile/cards/12-link-4-leetcode.svg" width="10.4%" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/kartikpareekai"><img src="./profile/cards/12-link-5-codechef.svg" width="10.4%" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/kartikpareekai"><img src="./profile/cards/12-link-6-gfg.svg" width="10.4%" alt="GeeksforGeeks" /></a>
+  <a href="https://www.hackerrank.com/profile/kartikpare0"><img src="./profile/cards/12-link-7-hackerrank.svg" width="10.4%" alt="HackerRank" /></a>
+  <a href="https://www.kaggle.com/kartikpareekai"><img src="./profile/cards/12-link-8-kaggle.svg" width="10.4%" alt="Kaggle" /></a>
+  <a href="https://kartikpareek.is-a.dev/"><img src="./profile/cards/12-link-9-portfolio.svg" width="10.4%" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
@@ -88,6 +89,6 @@
 - **Achievements:** live GitHub achievement badges with tier chips.
 - **Competitive Programming:** live solved counts for LeetCode, CodeChef, GeeksforGeeks and HackerRank (refreshed daily; shows "0 solved · active" until counts grow).
 - **Projects:** every public repository — cards above show live names, descriptions and language chips, linked to each repo.
-- **Links:** email, LinkedIn, GitHub, LeetCode, CodeChef, GeeksforGeeks, HackerRank and Portfolio — linked above.
+- **Links:** email, LinkedIn, GitHub, LeetCode, CodeChef, GeeksforGeeks, HackerRank, Kaggle and Portfolio — linked above.
 
 </details>
