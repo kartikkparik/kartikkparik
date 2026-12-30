@@ -30,7 +30,7 @@ jobs:
       - name: Render cards (live avatar + contribution data)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python profile/render.py
+        run: python profile/render_live.py
 
       - name: Commit updated cards
         run: |
