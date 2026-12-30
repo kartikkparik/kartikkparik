@@ -64,7 +64,7 @@
   <a href="https://github.com/kartikkparik"><img src="./profile/cards/12-link-3-github.svg" width="10.4%" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/kartikkparik/"><img src="./profile/cards/12-link-4-leetcode.svg" width="10.4%" alt="LeetCode" /></a>
   <a href="https://www.codechef.com/users/kartikpareekai"><img src="./profile/cards/12-link-5-codechef.svg" width="10.4%" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/kartiknzce"><img src="./profile/cards/12-link-6-gfg.svg" width="10.4%" alt="GeeksforGeeks" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/kartikkparik"><img src="./profile/cards/12-link-6-gfg.svg" width="10.4%" alt="GeeksforGeeks" /></a>
   <a href="https://www.hackerrank.com/profile/kartikpare0"><img src="./profile/cards/12-link-7-hackerrank.svg" width="10.4%" alt="HackerRank" /></a>
   <a href="https://www.kaggle.com/kartikpareekai"><img src="./profile/cards/12-link-8-kaggle.svg" width="10.4%" alt="Kaggle" /></a>
   <a href="https://kartikpareek.is-a.dev/"><img src="./profile/cards/12-link-9-portfolio.svg" width="10.4%" alt="Portfolio" /></a>

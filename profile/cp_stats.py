@@ -37,7 +37,7 @@ def fetch_codechef():
 
 
 def fetch_gfg():
-    html = _http_get("https://www.geeksforgeeks.org/profile/kartiknzce", 25).decode("utf-8", "ignore")
+    html = _http_get("https://www.geeksforgeeks.org/profile/kartikkparik", 25).decode("utf-8", "ignore")
     return {"solved": _scrape([r"total_problems_solved\\*\":(\d+)"], html),
             "rating": None}
 
