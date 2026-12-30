@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/cards/01-header.svg" width="100%" alt="Kartik Pareek — AI/ML engineer & full-stack developer" />
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Kartik Pareek — ML safety researcher and creative developer, author of FragileRefusal" />
 </p>
 
 <p align="center">
@@ -79,8 +79,8 @@
 <details>
 <summary>Text version of the cards above</summary>
 
-- **Header:** Kartik Pareek — AI/ML Engineer, Full-Stack Developer, Open-Source Builder, Systems & Android Dev. Jaipur, Rajasthan, India. B.Tech CSE (AI & ML) · Poornima University (2025–2029). Learning: Agentic AI Systems · Rust & Native Android · DSA.
-- **About:** a short chat-style intro — builds ML systems and interfaces; shipping Aura-AI, drashyam and friends; React on the surface, Rust & FastAPI underneath; agentic AI and Hinglish LLMs.
+- **Header:** Kartik Pareek — ML safety researcher and creative developer, author of the FragileRefusal preprint on LLM refusal in code-mixed Hinglish. Jaipur, Rajasthan, India. B.Tech CSE (AI/ML) · Poornima University (2025–2029). Building: FragileRefusal, Aura-AI, drashyam, Bhagola, Twiggy Genie.
+- **About:** a short chat-style intro — audits LLM safety in code-mixed Hinglish; builds ML systems and interfaces; React on the surface, Rust & FastAPI underneath; agentic AI and Hinglish LLMs.
 - **Tech Stack:** 36 tools — Languages: Python, C, C++, Rust, Kotlin, JavaScript, TypeScript, SQL, HTML5, CSS3, Bash, Markdown. Frontend & Mobile: React, Vite, Tailwind CSS, Jetpack Compose, Android, Next.js, Three.js, Node.js, Figma, Canva, PWA, Framer. Backend · AI · Tools: FastAPI, Flask, MongoDB, SQLite, PostgreSQL, Git, GitHub, GitHub Actions, Docker, Linux, Render, OpenAI.
 - **Stats:** isometric monthly-contribution bars for the last 12 months plus a computed GitHub rank; most-used languages by bytes in a 3D donut.
 - **Streak:** total contributions, current streak and longest streak with date ranges.
