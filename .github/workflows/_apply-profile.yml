@@ -1,0 +1,55 @@
+name: Apply AI Engineer wording
+
+on:
+  push:
+    branches: [feat/ai-engineer-title]
+    paths:
+      - ".github/workflows/_apply-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install fonttools pillow
+      - name: Apply wording patch
+        run: |
+          base64 -d > /tmp/patch.py <<'B64'
+          ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpkZWYgcmVwbChwYXRoLCBwYWlycyk6CiAgICBwID0gUGF0aChwYXRoKQogICAgcyA9IHAucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCiAgICBmb3Igb2xkLCBuZXcgaW4gcGFpcnM6CiAgICAgICAgaWYgb2xkIG5v
+          dCBpbiBzOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYibWlzc2luZyBpbiB7cGF0aH06IHtvbGRbOjYwXSFyfSIpCiAgICAgICAgcyA9IHMucmVwbGFjZShvbGQsIG5ldykKICAgIHAud3JpdGVfdGV4dChzLCBlbmNvZGluZz0idXRmLTgiKQoKcmVwbCgi
+          cHJvZmlsZS9yZW5kZXIucHkiLCBbCiAgICAoJyAgICByb2xlcyA9IFsiQUkvTUwgRW5naW5lZXIiLCAiRnVsbC1TdGFjayBEZXZlbG9wZXIiLCAiT3Blbi1Tb3VyY2UgQnVpbGRlciIsICJTeXN0ZW1zICYgQW5kcm9pZCBEZXYiXScsCiAgICAgJyAgICByb2xlcyA9
+          IFsiQUkgRW5naW5lZXIiLCAiRnVsbC1TdGFjayBEZXZlbG9wZXIiLCAiT3Blbi1Tb3VyY2UgQnVpbGRlciIsICJTeXN0ZW1zICYgQW5kcm9pZCBEZXYiXScpLAogICAgKCcgICAgICAgICgib3V0IiwgIkhpLCBJ4oCZbSBLYXJ0aWsg4oCUIGFuIEFJL01MIGVuZ2lu
+          ZWVyICYgZnVsbC1zdGFjayBkZXZlbG9wZXIuIiksXG4gICAgICAgICgiaW4iLCAiV2hhdCBkbyB5b3UgYnVpbGQ/IiksXG4gICAgICAgICgib3V0IiwgIk1MIHN5c3RlbXMsIEFuZHJvaWQgYXBwcyBhbmQgb3Blbi1zb3VyY2UgdG9vbHMgdGhhdCBzaGlwLiIpLCcs
+          CiAgICAgJyAgICAgICAgKCJvdXQiLCAiSGksIEnigJltIEthcnRpayDigJQgYW4gQUkgZW5naW5lZXIgJiBmdWxsLXN0YWNrIGRldmVsb3Blci4iKSxcbiAgICAgICAgKCJpbiIsICJXaGF0IGRvIHlvdSBidWlsZD8iKSxcbiAgICAgICAgKCJvdXQiLCAiQUkgcHJv
+          ZHVjdHMsIGFnZW50cywgYXV0b21hdGlvbnMgYW5kIG9wZW4tc291cmNlIHRvb2xzIHRoYXQgc2hpcC4iKSwnKSwKXSkKCnJlcGwoIlJFQURNRS5tZCIsIFsKICAgICgnICA8aW1nIHNyYz0iLi9wcm9maWxlL2NhcmRzLzAxLWhlYWRlci5zdmciIHdpZHRoPSIxMDAl
+          IiBhbHQ9IkthcnRpayBQYXJlZWsg4oCUIE1MIHNhZmV0eSByZXNlYXJjaGVyIGFuZCBjcmVhdGl2ZSBkZXZlbG9wZXIsIGF1dGhvciBvZiBGcmFnaWxlUmVmdXNhbCIgLz4nLAogICAgICcgIDxpbWcgc3JjPSIuL3Byb2ZpbGUvY2FyZHMvMDEtaGVhZGVyLnN2ZyIg
+          d2lkdGg9IjEwMCUiIGFsdD0iS2FydGlrIFBhcmVlayDigJQgQUkgRW5naW5lZXIuIEkgYnVpbGQgQUkgcHJvZHVjdHMsIGFnZW50cyBhbmQgYXV0b21hdGlvbnMuIiAvPicpLAogICAgKCctICoqSGVhZGVyOioqIEthcnRpayBQYXJlZWsg4oCUIE1MIHNhZmV0eSBy
+          ZXNlYXJjaGVyIGFuZCBjcmVhdGl2ZSBkZXZlbG9wZXIsIGF1dGhvciBvZiB0aGUgRnJhZ2lsZVJlZnVzYWwgcHJlcHJpbnQgb24gTExNIHJlZnVzYWwgaW4gY29kZS1taXhlZCBIaW5nbGlzaC4gSmFpcHVyLCBSYWphc3RoYW4sIEluZGlhLiBCLlRlY2ggQ1NFIChB
+          SS9NTCkgwrcgUG9vcm5pbWEgVW5pdmVyc2l0eSAoMjAyNeKAkzIwMjkpLiBCdWlsZGluZzogRnJhZ2lsZVJlZnVzYWwsIEF1cmEtQUksIGRyYXNoeWFtLCBCaGFnb2xhLCBUd2lnZ3kgR2VuaWUuXG4tICoqQWJvdXQ6KiogYSBzaG9ydCBjaGF0LXN0eWxlIGludHJv
+          IOKAlCBhdWRpdHMgTExNIHNhZmV0eSBpbiBjb2RlLW1peGVkIEhpbmdsaXNoOyBidWlsZHMgTUwgc3lzdGVtcyBhbmQgaW50ZXJmYWNlczsgUmVhY3Qgb24gdGhlIHN1cmZhY2UsIFJ1c3QgJiBGYXN0QVBJIHVuZGVybmVhdGg7IGFnZW50aWMgQUkgYW5kIEhpbmds
+          aXNoIExMTXMuJywKICAgICAnLSAqKkhlYWRlcjoqKiBLYXJ0aWsgUGFyZWVrIOKAlCBBSSBFbmdpbmVlci4gSSBidWlsZCBBSSBwcm9kdWN0cywgYWdlbnRzIGFuZCBhdXRvbWF0aW9ucy4gSmFpcHVyLCBSYWphc3RoYW4sIEluZGlhLiBCLlRlY2ggQ1NFIChBSS9N
+          TCkgwrcgUG9vcm5pbWEgVW5pdmVyc2l0eSAoMjAyNeKAkzIwMjkpLiBCdWlsZGluZzogQXVyYS1BSSwgZHJhc2h5YW0sIEJoYWdvbGEsIFR3aWdneSBHZW5pZS4gRnJhZ2lsZVJlZnVzYWw6IGEgc21hbGwgc3R1ZHkgb24gaG93IExMTXMgcmVmdXNlIGNvZGUtbWl4
+          ZWQgSGluZ2xpc2ggcHJvbXB0cywgd2l0aCBhIDE3NS10ZXN0IGV2YWx1YXRpb24gc3VpdGUuXG4tICoqQWJvdXQ6KiogYSBzaG9ydCBjaGF0LXN0eWxlIGludHJvIOKAlCBBSSBlbmdpbmVlciBidWlsZGluZyBBSSBwcm9kdWN0cywgYWdlbnRzIGFuZCBhdXRvbWF0
+          aW9uczsgYnVpbGRzIE1MIHN5c3RlbXMgYW5kIGludGVyZmFjZXM7IFJlYWN0IG9uIHRoZSBzdXJmYWNlLCBSdXN0ICYgRmFzdEFQSSB1bmRlcm5lYXRoOyBhZ2VudGljIEFJIGFuZCBIaW5nbGlzaCBMTE1zLicpLApdKQoKcHJpbnQoInByb2ZpbGUgcGF0Y2ggYXBw
+          bGllZCIpCg==
+          B64
+          python3 /tmp/patch.py
+      - name: Render cards (live avatar + contribution data)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python profile/render_live.py
+      - name: Commit updated cards
+        run: |
+          git config user.name "kartikkparik"
+          git config user.email "232898475+kartikkparik@users.noreply.github.com"
+          git add profile/cards README.md profile/render.py
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git push
