@@ -337,7 +337,7 @@ def header(st):
         f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="12" stroke="{TANG}" stroke-width="3"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="4" fill="{TANG}" class="breathe"/></g>'
     )
     x0 = 610
-    roles = ["AI/ML Engineer", "Full-Stack Developer", "Open-Source Builder", "Systems & Android Dev"]
+    roles = ["AI Engineer", "Full-Stack Developer", "Open-Source Builder", "Systems & Android Dev"]
     TD, n = 14, len(roles)
     per = 100 / n
     typing, css_type = "", ""
@@ -396,9 +396,9 @@ def about(avatar_src):
     W, H = 1280, 600
     msgs = [
         ("in", "Hey! Quick intro?"),
-        ("out", "Hi, I’m Kartik — an AI/ML engineer & full-stack developer."),
+        ("out", "Hi, I’m Kartik — an AI engineer & full-stack developer."),
         ("in", "What do you build?"),
-        ("out", "ML systems, Android apps and open-source tools that ship."),
+        ("out", "AI products, agents, automations and open-source tools that ship."),
         ("in", "Tech you reach for?"),
         ("out", "Python · Rust · Kotlin · React · FastAPI · PostgreSQL · Docker"),
         ("in", "And right now?"),
