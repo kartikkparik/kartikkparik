@@ -20,6 +20,7 @@ from PIL import Image, ImageOps, ImageFilter
 
 USER = "kartikkparik"
 NAME = "Kartik Pareek"
+EMAIL = "kartik@kartikpareek.is-a.dev"
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "cards"
 FONTS = ROOT / "fonts"
@@ -1077,6 +1078,7 @@ def write_readme(data):
         for i, r in enumerate(data))
     block = f"<!-- PROJECTS:START -->\n<p align=\"center\">\n{rows}\n</p>\n<!-- PROJECTS:END -->"
     md2 = re.sub(r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->", block, md, flags=re.S)
+    md2 = re.sub(r'mailto:[^"]+', f"mailto:{EMAIL}", md2)
     if md2 != md:
         p.write_text(md2, encoding="utf-8")
         print("  README.md                  projects block updated")
